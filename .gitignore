@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+
+# IDE
+.claude/
+.vscode/
+.idea/
+
+# Project operation record (internal use only)
+CLAUDE.md
+
+# Experiment outputs (large files)
+exp/vp_cifar10_ncsnpp/checkpoints/
+exp/vp_cifar10_ncsnpp/checkpoints-meta/
+exp/vp_cifar10_ncsnpp/eval/
+exp/vp_cifar10_ncsnpp/tensorboard/
+
+# TensorFlow datasets cache
+/root/tensorflow_datasets/
